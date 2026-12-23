@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.hasTag("diary")
+properties:
+  file.name:
+    displayName: Entry
+  note.date:
+    displayName: Date
+  note.mood:
+    displayName: Mood
+  note.location:
+    displayName: Location
+views:
+  - type: table
+    name: Chronological Diary
+    order:
+      - file.name
+      - note.date
+      - note.mood
+      - note.location
+    sort:
+      - property: note.date
+        direction: DESC

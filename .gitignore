@@ -163,3 +163,18 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# Obsidian workspace state (changes constantly, not diary content)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Quartz 5.5 / Node.js
+node_modules/
+public/
+.quartz-cache/
+
+# Private diary entries (keep local / separate private repo)
+content/private/*
+!content/private/.gitkeep

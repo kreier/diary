@@ -44,9 +44,21 @@ flowchart LR
    ```
    Open `http://localhost:8080` to browse your diary.
 
+## Starter Files Included
+
+- [`quartz.config.yaml`](quartz.config.yaml) — Ready-to-customize Quartz 5.5 configuration with Obsidian-flavored Markdown, Explorer, Search, Backlinks, Graph, Note Properties, Alias Redirects, and JPEG `og-image` settings.
+- [`content/index.md`](content/index.md) — Sample landing page linking to the diary entry, Base, and Canvas.
+- [`content/diary/2020s/2026/2026-12-23.md`](content/diary/2020s/2026/2026-12-23.md) — Sample diary entry showing frontmatter, callouts, wikilinks, and "On This Day" links.
+- [`content/templates/daily-entry.md`](content/templates/daily-entry.md) — Obsidian daily entry template (ignored by Quartz via `ignorePatterns`).
+- [`content/bases/diary-index.base`](content/bases/diary-index.base) — Sample Obsidian Base table view sorted newest first.
+- [`content/canvases/2026-highlights.canvas`](content/canvases/2026-highlights.canvas) — Sample Obsidian Canvas timeline board.
+- `content/private/` — Placeholder folder ignored by both Git (`.gitignore`) and Quartz (`ignorePatterns`).
+
 ## Current Repository Status
 
-Right now this repository is a lightweight starter containing this documentation and an existing GitHub Pages workflow ([.github/workflows/jekyll-gh-pages.yml](.github/workflows/jekyll-gh-pages.yml)) that builds with Jekyll via `kreier/status-api`. See [Deployment & Hosting](docs/deployment.md) for how to transition to Quartz 5.5 when you are ready to publish a full vault.
+Release **0.1.0** provides the full documentation and starter vault files for Obsidian + Quartz 5.5. The existing GitHub Pages workflow ([.github/workflows/jekyll-gh-pages.yml](.github/workflows/jekyll-gh-pages.yml)) still builds with Jekyll via `kreier/status-api`; see [Deployment & Hosting](docs/deployment.md) for how to transition to Quartz 5.5 when you are ready to publish.
+
+See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
 ## License
 

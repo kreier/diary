@@ -1,0 +1,111 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+configuration:
+  pageTitle: "Diary"
+  pageTitleSuffix: " · Personal Archive"
+  enableSPA: true
+  enablePopovers: true
+  analytics: null
+  locale: en-US
+  # Set to your actual domain or GitHub Pages subpath (no https://, no trailing slash)
+  baseUrl: username.github.io/diary
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - "**/._*"
+  links:
+    # Matches Obsidian's "Shortest path when possible" setting
+    markdownLinkResolution: shortest
+
+plugins:
+  # --- Content transformers ---
+  - source: "@quartz-community/created-modified-date"
+    enabled: true
+    options:
+      defaultDateType: created
+      priority: ["frontmatter", "git", "filesystem"]
+    order: 10
+
+  - source: "@quartz-community/syntax-highlighting"
+    enabled: true
+    options:
+      theme:
+        light: github-light
+        dark: github-dark
+      keepBackground: false
+    order: 20
+
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    order: 30
+
+  # Essential for Obsidian wikilinks, callouts, highlights, tags, embeds, .canvas, and .base
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    options:
+      enableInHtmlEmbed: false
+      enableCheckbox: true
+    order: 40
+
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+    order: 50
+
+  - source: "@quartz-community/description"
+    enabled: true
+    order: 70
+
+  - source: "@quartz-community/latex"
+    enabled: true
+    options:
+      renderEngine: katex
+    order: 80
+
+  # --- UI / layout plugins ---
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: "Archive"
+      folderClickBehavior: "link"
+      folderDefaultState: "collapsed"
+      useSavedState: true
+    layout:
+      position: left
+      priority: 50
+
+  - source: "@quartz-community/search"
+    enabled: true
+    layout:
+      position: left
+      priority: 20
+
+  - source: "@quartz-community/backlinks"
+    enabled: true
+    options:
+      hideWhenEmpty: true
+    layout:
+      position: right
+      priority: 30
+
+  - source: "@quartz-community/graph"
+    enabled: true
+    layout:
+      position: right
+      priority: 10
+
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      maxValueHeight: 4
+    layout:
+      position: beforeBody
+      priority: 10
+
+  # --- Emitters & link helpers ---
+  - source: "@quartz-community/alias-redirects"
+    enabled: true
+
+  - source: "@quartz-community/og-image"
+    enabled: true
+    options:
+      imageFormat: jpeg

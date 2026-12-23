@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "node-home",
+      "type": "file",
+      "file": "index.md",
+      "x": -320,
+      "y": -60,
+      "width": 260,
+      "height": 120
+    },
+    {
+      "id": "node-2026-12-23",
+      "type": "file",
+      "file": "diary/2020s/2026/2026-12-23.md",
+      "x": 40,
+      "y": -80,
+      "width": 300,
+      "height": 160
+    },
+    {
+      "id": "node-note",
+      "type": "text",
+      "text": "Add trip photos, yearly summaries, and milestone notes here to build a visual timeline.",
+      "x": 40,
+      "y": 140,
+      "width": 300,
+      "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-home-entry",
+      "fromNode": "node-home",
+      "fromSide": "right",
+      "toNode": "node-2026-12-23",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-entry-note",
+      "fromNode": "node-2026-12-23",
+      "fromSide": "bottom",
+      "toNode": "node-note",
+      "toSide": "top"
+    }
+  ]
+}
