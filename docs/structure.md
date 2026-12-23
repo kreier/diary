@@ -71,7 +71,7 @@ Save this as `content/templates/daily-entry.md`:
 ````markdown
 ---
 title: "{{date:YYYY-MM-DD}}"
-date: {{date:YYYY-MM-DD}}
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - diary
   - year/{{date:YYYY}}

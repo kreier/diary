@@ -1,0 +1,8 @@
+# Jekyll configuration for GitHub Pages (while docs & starter files are hosted with Jekyll)
+exclude:
+  - content/templates
+  - content/private
+  - quartz.config.yaml
+  - node_modules
+  - public
+  - .quartz-cache
