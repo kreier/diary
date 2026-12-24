@@ -1,5 +1,8 @@
 # Diary
 
+![GitHub License](https://img.shields.io/github/license/kreier/diary)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/diary)
+
 Use simple, future-proof Markdown files to keep a personal diary spanning decades—authored in [Obsidian](https://obsidian.md/) and published as a fast static website with [Quartz 5.5](https://quartz.jzhao.xyz/).
 
 > **Why this combination?**
